@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {% block insert %}
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+  <div class="card text-bg-secondary mb-3" style="max-width: 24rem;">
+    <div class="card-header">Register</div>
     <div class="card-body">
-      <h4 class="card-title text-center mb-4">Register</h4>
+      <h5 class="card-title text-center mb-4">Create Account</h5>
       {% if error %}
       <div class="alert alert-danger" role="alert">
         {{ error }}
@@ -20,7 +23,9 @@
           <label for="exampleInputPassword1" class="form-label">Pass:</label>
           <input type="password" name="password" id="password" class="form-control">
         </div>
-        <button type="submit" class="btn btn-primary w-100">Submit</button>
+        <button type="submit" class="btn btn-dark w-100">Submit</button>
       </form>
     </div>
+  </div>
+</div>
 {% endblock insert %}

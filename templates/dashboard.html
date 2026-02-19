@@ -1,8 +1,12 @@
 {% extends "base.html" %}
 {% block insert %}
-
-    
-      <h1 class="card-title">{{ user.name }}</h1>
-      <h3 class="card-text text-muted">My Dashboard</h3>
-
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+  <div class="card text-bg-success mb-3" style="max-width: 24rem;">
+    <div class="card-header">Dashboard</div>
+    <div class="card-body">
+      <h5 class="card-title">{{ user.name }}</h5>
+      <p class="card-text">Welcome to your dashboard!</p>
+    </div>
+  </div>
+</div>
 {% endblock insert %}
